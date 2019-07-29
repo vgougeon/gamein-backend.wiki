@@ -39,7 +39,11 @@ Pour mettre en place un serveur web :
 
 **Résumé du fichier**
 
-On écoute sur le port 80, dans le cas ou l'URL est celle de base (location /) , on déclare le chemin de nos fichiers statiques, et **(try_files) dans le cas ou l'url ne désigne pas un fichier, on redirige la requete vers index.htm** : Comme ça, nos simples requetes http pour aller chercher le JS ou d'autres ressources fonctionnent, mais toutes les autres redirigent vers l'app
+On écoute sur le port 80,
+
+Dans le cas ou l'URL est celle de base (location /) , on déclare le chemin de nos fichiers statiques, et **(try_files) dans le cas ou l'url ne désigne pas un fichier, on redirige la requete vers index.htm** : Comme ça, nos simples requetes http pour aller chercher le JS ou d'autres ressources fonctionnent, mais toutes les autres redirigent vers l'app
+
+Dans le cas ou l'url commence pas /api, on redirige simplement vers le port 3000, ça s'appelle un **reverse proxy**
 
 Pour activer cette configuration, il faudra créer un lien symbolique vers ce fichier de configuration dans “sites-enabled” (utiliser des chemins absolus). Ce dossier contiendra toutes les configurations que nginx devra prendre en compte.
 
