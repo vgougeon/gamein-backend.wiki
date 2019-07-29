@@ -9,4 +9,4 @@ D'abord on ajoute les sources
 
 Puis on installe globalement
 
-sudo apt install -y nodejs
+`sudo apt install -y nodejs`
