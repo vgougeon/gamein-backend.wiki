@@ -2,24 +2,23 @@
 
 Le serveur fonctionne sous Debian 9 (stretch)
 
-Il devra contenir 
-- Un service nginx pour rediriger les requetes vers API, fichiers...
-- nos fichiers statiques react buildés, 
-- une API pour le back
+### Fonctionnalités
+- Service nginx pour rediriger les requetes vers API, fichiers...
+- Fichiers statiques React buildés, 
+- API pour le back
   - Serveur nodejs
   - MongoDB
 
-Packages
+### Packages
 - git
 - node
 - mongodb
 - nginx
 - react
 
-Elements facultatifs
+### Elements facultatifs
 - Builder automatiquement sur le serveur lorsqu'on git push depuis chez nous
 - Certificat SSL
 - Snapshots
 - Accès FTP
-- 
 
