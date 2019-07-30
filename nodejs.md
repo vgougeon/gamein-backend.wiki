@@ -10,3 +10,18 @@ D'abord on ajoute les sources
 Puis on installe globalement
 
 `sudo apt install -y nodejs`
+
+## Executer
+
+Pour que notre index.js s'ouvre, on va utiliser la commande *forever* .
+`forever start index.js`
+
+Cela va créé un service pour index.js qui
+- Restera en marche tout le temps
+- Restart on crash
+
+Si on travail sur le back il existe la commande : 
+
+`forever -w index.js`
+
+Cette commande permet de reload automatiquement à chaque sauvegarde.
